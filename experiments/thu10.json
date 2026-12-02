@@ -1,0 +1,22 @@
+{
+  "note": "Từ thu7, mở rộng lên 200 ảnh synthetic ban ngày (night=0, cả trời quang và mưa) để tăng số lượng car, person và độ đa dạng ánh sáng.",
+  "real": 3,
+  "synth": {
+    "count": 200,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.4,
+    "mosaic": 0.8,
+    "mixup": 0.1
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}

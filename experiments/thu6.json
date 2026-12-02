@@ -1,0 +1,28 @@
+{
+  "note": "Từ thu4, thêm augmentation nâng cao offline trên ảnh synthetic (đổi phong cách FDA theo ảnh thật và dán thêm car, person cỡ nhỏ).",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.4
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 3,
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

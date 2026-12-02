@@ -1,0 +1,91 @@
+{
+  "name": "thu8",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu7, tăng iterations từ 400 lên 800 bước để kiểm tra mô hình có hội tụ tốt hơn hay bắt đầu overfit trên 30 ảnh thật.",
+    "real": 3,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "rain": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.4,
+      "mosaic": 0.8,
+      "mixup": 0.1
+    },
+    "offline": {},
+    "iterations": 800,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 112,
+  "labels": "0a0322f4ccab",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 42,
+        "tp": 23,
+        "fp": 9,
+        "ap50": 58.9,
+        "recall": 54.8,
+        "precision": 71.9
+      },
+      "car": {
+        "support": 107,
+        "tp": 73,
+        "fp": 14,
+        "ap50": 76.9,
+        "recall": 68.2,
+        "precision": 83.9
+      },
+      "all": {
+        "support": 149,
+        "tp": 96,
+        "fp": 23,
+        "ap50": 67.9,
+        "recall": 64.4,
+        "precision": 80.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 95.5,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 97.8,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}

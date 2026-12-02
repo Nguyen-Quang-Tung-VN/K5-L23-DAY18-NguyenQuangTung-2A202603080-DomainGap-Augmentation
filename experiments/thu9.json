@@ -1,0 +1,24 @@
+{
+  "note": "Từ thu8, mở khóa toàn bộ backbone (freeze=0 thay vì 10) để xem các tầng đặc trưng thích nghi tốt hơn hay làm quên đặc trưng pretrained.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.4,
+    "mosaic": 0.8,
+    "mixup": 0.1
+  },
+  "offline": {},
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 0
+}

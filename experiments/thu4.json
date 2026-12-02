@@ -1,0 +1,22 @@
+{
+  "note": "Từ thu3, chỉ bật augmentation đơn giản (lật ngang, đổi màu HSV, dịch và thu phóng) để đo riêng tác động của biến đổi đơn giản.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.4
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
